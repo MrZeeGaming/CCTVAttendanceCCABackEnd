@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+faceenv/
+.venv/
+venv/
+instance/
+.env
